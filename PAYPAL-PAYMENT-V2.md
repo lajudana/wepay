@@ -93,23 +93,23 @@ git status --short
 git diff --cached --name-only
 ```
 
- *Semak bahawa senarai staged hanya mengandungi perubahan yang anda mahu commit dan .env sebenar tiada dalam senarai. Kemudian jalankan git commit -m `Add PayPal iframe sandbox exampe`*
+ `Semak bahawa senarai staged hanya mengandungi perubahan yang anda mahu commit dan .env sebenar tiada dalam senarai. Kemudian jalankan git commit -m `Add PayPal iframe sandbox exampe`
 
 ## `Jika disambungkan kepada laman sebenar`
 
 ```bash
 
-##### • Gunakan origin HTTPS yang berasingan untuk halaman merchant dan iframe. Pada merchant, tetapkan frame-src kepada origin iframe. Pada respons HTTP iframe, tetapkan frame-ancestors kepada origin merchant yang dibenarkan. X-Frame-Options: SAMEORIGIN pada respons iframe bercanggah dengan embed merchant cross-origin.
+`Gunakan origin HTTPS yang berasingan untuk halaman merchant dan iframe. Pada merchant, tetapkan frame-src kepada origin iframe. Pada respons HTTP iframe, tetapkan frame-ancestors kepada origin merchant yang dibenarkan. X-Frame-Options: SAMEORIGIN pada respons iframe bercanggah dengan embed merchant cross-origin.`
 ```
 
 ```bash
 
-##### • Semak event.origin, event.source dan struktur mesej. Tetapkan targetOrigin yang tepat untuk postMessage dan guna textContent jika mesej perlu dipaparkan dalam UI.
+`Semak event.origin, event.source dan struktur mesej. Tetapkan targetOrigin yang tepat untuk postMessage dan guna textContent jika mesej perlu dipaparkan dalam UI.`
 ```
 
 ```bash
 
-##### • Kira amaun di server dan sahkan transaksi serta status capture COMPLETED pada backend sebelum menandakan invois sebagai dibayar. Mesej iframe berfungsi sebagai maklum balas UI.
+`Kira amaun di server dan sahkan transaksi serta status capture COMPLETED pada backend sebelum menandakan invois sebagai dibayar. Mesej iframe berfungsi sebagai maklum balas UI`
 ```
 
-[Panduan PayPal · README contoh iframe · MDN frame-ancestors](https://github.com/paypal-examples/v6-web-sdk-sample-integration.git/)
+`[Panduan PayPal · README contoh iframe · MDN frame-ancestors](https://github.com/paypal-examples/v6-web-sdk-sample-integration.git`/)
