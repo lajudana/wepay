@@ -74,14 +74,17 @@ npm start
 ## Terminal 2 — halaman merchant dan iframe
 
 ```sh
-cd examples/paypal-iframe/client/components/paypalPayments/oneTimePayment/html/src/advanced/sandboxedIframe
+cd `examples/paypal-iframe/client/components/paypalPayments/oneTimePayment/html/src/advanced/sandboxedIframe`
 npm install
 npm start
 ```
-  //Pendekatan Tujuan. 
-Buka halaman merchant pada peranti yang menjalankan demo. Jika demo berjalan pada EC2, gunakan SSH local port forwarding untuk port 3001 dan 3000 daripada peranti yang membuka halaman. Port 8080 kekal sebagai sambungan dari Vite ke backend pada EC2. Pastikan terminal menunjukkan port asal kerana origin mesej dan URL iframe bergantung pada port tersebut.
 
-Semak sebelum commit
+```tsx
+
+Buka halaman merchant pada peranti yang menjalankan demo. Jika demo berjalan pada EC2, gunakan SSH local port forwarding untuk port 3001 dan 3000 daripada peranti yang membuka halaman. Port 8080 kekal sebagai sambungan dari Vite ke backend pada EC2. Pastikan terminal menunjukkan port asal kerana origin mesej dan URL iframe bergantung pada port tersebut.
+```
+
+***Semak sebelum commit***
 
 ```bash
 
@@ -90,12 +93,23 @@ git status --short
 git diff --cached --name-only
 ```
 
-Semak bahawa senarai staged hanya mengandungi perubahan yang anda mahu commit dan .env sebenar tiada dalam senarai. Kemudian jalankan git commit -m "Add PayPal iframe sandbox example".
+ *Semak bahawa senarai staged hanya mengandungi perubahan yang anda mahu commit dan .env sebenar tiada dalam senarai. Kemudian jalankan git commit -m `Add PayPal iframe sandbox exampe`*
 
-Jika disambungkan kepada laman sebenar
+## `Jika disambungkan kepada laman sebenar`
 
-• Gunakan origin HTTPS yang berasingan untuk halaman merchant dan iframe. Pada merchant, tetapkan frame-src kepada origin iframe. Pada respons HTTP iframe, tetapkan frame-ancestors kepada origin merchant yang dibenarkan. X-Frame-Options: SAMEORIGIN pada respons iframe bercanggah dengan embed merchant cross-origin.
-• Semak event.origin, event.source dan struktur mesej. Tetapkan targetOrigin yang tepat untuk postMessage dan guna textContent jika mesej perlu dipaparkan dalam UI.
-• Kira amaun di server dan sahkan transaksi serta status capture COMPLETED pada backend sebelum menandakan invois sebagai dibayar. Mesej iframe berfungsi sebagai maklum balas UI.
+```bash
 
-Panduan PayPal · README contoh iframe · MDN frame-ancestors
+##### • Gunakan origin HTTPS yang berasingan untuk halaman merchant dan iframe. Pada merchant, tetapkan frame-src kepada origin iframe. Pada respons HTTP iframe, tetapkan frame-ancestors kepada origin merchant yang dibenarkan. X-Frame-Options: SAMEORIGIN pada respons iframe bercanggah dengan embed merchant cross-origin.
+```
+
+```bash
+
+##### • Semak event.origin, event.source dan struktur mesej. Tetapkan targetOrigin yang tepat untuk postMessage dan guna textContent jika mesej perlu dipaparkan dalam UI.
+```
+
+```bash
+
+##### • Kira amaun di server dan sahkan transaksi serta status capture COMPLETED pada backend sebelum menandakan invois sebagai dibayar. Mesej iframe berfungsi sebagai maklum balas UI.
+```
+
+[Panduan PayPal · README contoh iframe · MDN frame-ancestors](https://github.com/paypal-examples/v6-web-sdk-sample-integration.git/)
